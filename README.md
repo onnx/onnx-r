@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Looking for maintainers.** This package is no longer maintained and does not work with current releases of the `onnx` Python package. Unless new maintainers step forward by January 31, 2027, the ONNX project plans to deprecate it and archive this repository. If you would like to help, see [issue #10](https://github.com/onnx/onnx-r/issues/10).
+
 **Note**: This package has been maintained by [@terrytangyuan](https://github.com/terrytangyuan) since 2018. Please [consider sponsoring](https://github.com/sponsors/terrytangyuan)!
 
 <p align="left"><img width="60%" src="vignettes/imgs/ONNX_logo_main.png"/><img width="20%" src="vignettes/imgs/Rlogo.png"/></p>
